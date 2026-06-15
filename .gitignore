@@ -1,0 +1,25 @@
+# Local tooling / editors
+.claude/
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Working artifacts / scratch screenshots (not part of the site)
+assets/image.png
+/image.png
+/image1.png
+_*.html
+_*.js
+_*.png
+
+# Dependencies / build (not used by this static site, kept for safety)
+node_modules/
+dist/
+.cache/
+*.log

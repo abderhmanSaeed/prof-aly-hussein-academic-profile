@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aly-hussein.netlify.app/sitemap.xml
